@@ -9,10 +9,23 @@ const sans = Manrope({
   weight: ["300", "400", "500", "600", "700"],
 });
 
+const title = "Hikari | Made-to-measure curtains & blinds in Bangkok";
+const description =
+  "Curtains, sheers and blinds made to measure for your windows. Free home measuring and installation across greater Bangkok.";
+
+// Absolute base for share images. On Vercel the production URL is picked up automatically;
+// set NEXT_PUBLIC_SITE_URL when hosting elsewhere.
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+
 export const metadata: Metadata = {
-  title: "Hikari — Made-to-measure curtains & blinds in Bangkok",
-  description:
-    "Curtains, sheers and blinds made to measure for your windows. Free home measuring and installation across greater Bangkok.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  // The image itself comes from app/opengraph-image.tsx
+  openGraph: { type: "website", siteName: "Hikari", locale: "en_US", title, description },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
