@@ -116,9 +116,6 @@ export default function Visit() {
           </ol>
 
           <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 lg:mt-auto lg:pt-12">
-            <a href={brand.phoneHref} className="text-[15px] font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-white">
-              {brand.phone}
-            </a>
             <div className="flex gap-3">
               {socials.map((s) => (
                 <a key={s.label} href={s.href} aria-label={s.label} className="opacity-80 transition-opacity hover:opacity-100">
