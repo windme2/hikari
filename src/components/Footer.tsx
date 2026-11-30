@@ -52,7 +52,7 @@ export default function Footer() {
             ))}
           </ul>
           <p className="max-w-[46ch] text-[13px] leading-relaxed text-sumi/55 lg:max-w-none">
-            {brand.address} · {brand.hours}
+            {brand.hours} · {brand.address}
           </p>
           <button
             type="button"

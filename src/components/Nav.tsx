@@ -231,7 +231,7 @@ export default function Nav() {
                 Book a free visit
               </a>
             </div>
-            <p className="px-4 pb-2 pt-4 text-[13px] text-sumi/50">{brand.address} · {brand.hours}</p>
+            <p className="px-4 pb-2 pt-4 text-[13px] text-sumi/50">{brand.hours} · {brand.address}</p>
           </motion.div>
         )}
       </AnimatePresence>

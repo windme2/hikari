@@ -3,7 +3,7 @@ export const img = (id: string, w = 2000) =>
 
 export const brand = {
   name: "Hikari",
-  address: "Bangna, Bangkok",
+  address: "Bangkok, Thailand",
   hours: "Mon–Fri 10:00–19:00",
   line: "https://line.me/",
 };
