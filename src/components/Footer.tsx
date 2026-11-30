@@ -10,8 +10,6 @@ const nav = [
   { href: "#catalog", label: "Catalog" },
   { href: "#studio", label: "Light Studio" },
   { href: "#work", label: "Rooms" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
 ];
 
 export default function Footer() {
