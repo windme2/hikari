@@ -168,7 +168,7 @@ export const reviews = [
   { name: "Ton R.", place: "Townhouse, Ari", quote: "The bedroom is truly dark now. Seams are perfect and they finished the whole house in a single day." },
   { name: "Mint K.", place: "House, Bang Na", quote: "Sent photos on LINE and had a rough quote the same day. The final price matched almost exactly." },
   { name: "James W.", place: "Condo, Thonglor", quote: "The zebra blinds in my office kill the glare on my screens but I still get the view. Exactly what I asked for." },
-  { name: "Nok P.", place: "Café, Nimman", quote: "They dressed eleven windows over a weekend so we didn't have to close. Neat, quiet and on time." },
+  { name: "Nok P.", place: "Café, Ekkamai", quote: "They dressed eleven windows over a weekend so we didn't have to close. Neat, quiet and on time." },
   { name: "Arthit C.", place: "House, Ratchapruek", quote: "Two years on, the linen still hangs beautifully and hasn't faded at all in the west-facing room." },
 ];
 
