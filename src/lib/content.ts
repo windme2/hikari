@@ -175,7 +175,7 @@ export const reviews = [
 /* ---------- Home visit ---------- */
 
 export const visitSteps = [
-  { title: "Book a time", body: "Leave your number. We call back within one working day." },
+  { title: "Request a visit", body: "Try the booking form with a sample phone number." },
   { title: "Measure & choose", body: "We measure every window and bring 300+ fabrics to try in your light." },
   { title: "Installed in a day", body: "Made in 7 days, then fitted and steamed in a single visit." },
 ];
