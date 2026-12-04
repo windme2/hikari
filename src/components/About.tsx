@@ -5,8 +5,8 @@ import { CountUp, RevealText, settle } from "./ui/motion";
 import { aboutStats } from "@/lib/content";
 
 const milestones = [
-  { year: "2014", text: "A two-person workroom in Nonthaburi" },
-  { year: "2019", text: "Showroom opens in Bangna" },
+  { year: "2018", text: "Showroom opens in Bangkok" },
+  { year: "2022", text: "A bigger workroom, with our own sewing and fitting team" },
   { year: "2026", text: "4,800+ windows across greater Bangkok" },
 ];
 

@@ -10,8 +10,6 @@ const nav = [
   { href: "#catalog", label: "Catalog" },
   { href: "#studio", label: "Light Studio" },
   { href: "#work", label: "Rooms" },
-  { href: "#about", label: "About" },
-  { href: "#contact", label: "Contact" },
 ];
 
 export default function Footer() {
@@ -52,7 +50,7 @@ export default function Footer() {
             ))}
           </ul>
           <p className="max-w-[46ch] text-[13px] leading-relaxed text-sumi/55 lg:max-w-none">
-            {brand.address} · <a href={brand.phoneHref} className="hover:text-sumi">{brand.phone}</a> · {brand.hours}
+            {brand.hours} · {brand.address}
           </p>
           <button
             type="button"

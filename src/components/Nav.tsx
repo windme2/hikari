@@ -140,12 +140,6 @@ export default function Nav() {
 
         <div className="flex items-center justify-end gap-1.5">
           <a
-            href={brand.phoneHref}
-            className={`hidden px-3 text-[13px] font-medium transition-colors duration-300 md:block ${light ? "text-white" : "text-sumi"}`}
-          >
-            {brand.phone}
-          </a>
-          <a
             href="#contact"
             className={`group hidden items-center gap-3 rounded-full py-1.5 pl-5 pr-1.5 text-[13px] font-semibold transition-colors duration-300 sm:flex ${
               light ? "bg-white text-sumi" : "bg-sumi text-white"
@@ -228,7 +222,7 @@ export default function Nav() {
                 </motion.li>
               ))}
             </ul>
-            <div className="mt-3 grid gap-2 border-t border-sumi/10 px-1 pt-4 sm:grid-cols-2">
+            <div className="mt-3 grid gap-2 border-t border-sumi/10 px-1 pt-4">
               <a
                 href="#contact"
                 onClick={() => setOpen(false)}
@@ -236,11 +230,8 @@ export default function Nav() {
               >
                 Book a free visit
               </a>
-              <a href={brand.phoneHref} className="rounded-full bg-washi py-3.5 text-center text-sm font-semibold">
-                Call {brand.phone}
-              </a>
             </div>
-            <p className="px-4 pb-2 pt-4 text-[13px] text-sumi/50">{brand.address} · {brand.hours}</p>
+            <p className="px-4 pb-2 pt-4 text-[13px] text-sumi/50">{brand.hours} · {brand.address}</p>
           </motion.div>
         )}
       </AnimatePresence>

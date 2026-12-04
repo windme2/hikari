@@ -116,9 +116,6 @@ export default function Visit() {
           </ol>
 
           <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 lg:mt-auto lg:pt-12">
-            <a href={brand.phoneHref} className="text-[15px] font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-white">
-              {brand.phone}
-            </a>
             <div className="flex gap-3">
               {socials.map((s) => (
                 <a key={s.label} href={s.href} aria-label={s.label} className="opacity-80 transition-opacity hover:opacity-100">
@@ -163,23 +160,27 @@ export default function Visit() {
                     />
                   </svg>
                 </span>
-                <h3 className="mt-6 text-2xl font-semibold tracking-[-0.02em]">Request received</h3>
+                <h3 className="mt-6 text-2xl font-semibold tracking-[-0.02em]">Demo request complete</h3>
                 <p className="mt-2 text-[14px] leading-relaxed text-sumi/65">
-                  We’ll call you within one working day to book your free home visit
-                  {fabric ? <>, and we’ll bring <span className="font-semibold text-sumi">{fabric.name}</span> along.</> : "."}
+                  Your details stayed in this browser.
                 </p>
+                {fabric && (
+                  <p className="mt-2 text-[14px] leading-relaxed text-sumi/65">
+                    You selected <span className="font-semibold text-sumi">{fabric.name}</span>.
+                  </p>
+                )}
                 <button
                   type="button"
                   onClick={() => setSent(false)}
                   className="mt-6 rounded-full px-5 py-2.5 text-sm font-medium ring-1 ring-sumi/15 hover:bg-washi"
                 >
-                  Send another request
+                  Try again
                 </button>
               </motion.div>
             ) : (
               <motion.form key="form" onSubmit={onSubmit} noValidate exit={{ opacity: 0 }} className="grid gap-3">
                 <h3 className="text-[22px] font-semibold tracking-[-0.02em]">Leave a request</h3>
-                <p className="mb-2 text-[13px] text-sumi/55">We reply within one working day.</p>
+                <p className="mb-2 text-[13px] text-sumi/55">Demo only. Use a sample phone number.</p>
                 <AnimatePresence initial={false}>
                   {fabric && (
                     <motion.div

@@ -3,9 +3,7 @@ export const img = (id: string, w = 2000) =>
 
 export const brand = {
   name: "Hikari",
-  phone: "+66 2 123 4567",
-  phoneHref: "tel:+6621234567",
-  address: "Bangna, Bangkok",
+  address: "Bangkok, Thailand",
   hours: "Mon–Fri 10:00–19:00",
   line: "https://line.me/",
 };
@@ -170,14 +168,14 @@ export const reviews = [
   { name: "Ton R.", place: "Townhouse, Ari", quote: "The bedroom is truly dark now. Seams are perfect and they finished the whole house in a single day." },
   { name: "Mint K.", place: "House, Bang Na", quote: "Sent photos on LINE and had a rough quote the same day. The final price matched almost exactly." },
   { name: "James W.", place: "Condo, Thonglor", quote: "The zebra blinds in my office kill the glare on my screens but I still get the view. Exactly what I asked for." },
-  { name: "Nok P.", place: "Café, Nimman", quote: "They dressed eleven windows over a weekend so we didn't have to close. Neat, quiet and on time." },
+  { name: "Nok P.", place: "Café, Ekkamai", quote: "They dressed eleven windows over a weekend so we didn't have to close. Neat, quiet and on time." },
   { name: "Arthit C.", place: "House, Ratchapruek", quote: "Two years on, the linen still hangs beautifully and hasn't faded at all in the west-facing room." },
 ];
 
 /* ---------- Home visit ---------- */
 
 export const visitSteps = [
-  { title: "Book a time", body: "Leave your number. We call back within one working day." },
+  { title: "Request a visit", body: "Try the booking form with a sample phone number." },
   { title: "Measure & choose", body: "We measure every window and bring 300+ fabrics to try in your light." },
   { title: "Installed in a day", body: "Made in 7 days, then fitted and steamed in a single visit." },
 ];
