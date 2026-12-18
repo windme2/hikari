@@ -26,6 +26,8 @@ export const metadata: Metadata = {
   // The image itself comes from app/opengraph-image.tsx
   openGraph: { type: "website", siteName: "Hikari", locale: "en_US", title, description },
   twitter: { card: "summary_large_image", title, description },
+  // A demo for a studio that doesn't exist, so it stays out of search results
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
