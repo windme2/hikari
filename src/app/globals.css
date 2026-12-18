@@ -151,3 +151,11 @@ html.lenis body {
 .studio-range--light::-moz-range-track {
   background: linear-gradient(to right, #fff var(--fill), rgb(255 255 255 / 0.22) var(--fill));
 }
+
+/* Swipeable rows on phones */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

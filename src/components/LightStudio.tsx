@@ -89,8 +89,8 @@ export default function LightStudio() {
           ))}
 
           {/* Readout */}
-          <div className="absolute left-3 top-3 flex items-center gap-2 rounded-full bg-black/35 py-1.5 pl-1.5 pr-3.5 sm:gap-3 sm:py-2 sm:pl-2 sm:pr-4 text-white ring-1 ring-white/20 backdrop-blur-md sm:left-5 sm:top-5">
-            <span className="relative grid size-9 place-items-center rounded-full bg-sunbeam text-sumi">
+          <div className="absolute left-3 top-3 flex items-center gap-2 rounded-full bg-black/35 py-1 pl-1 pr-3 sm:gap-3 sm:py-2 sm:pl-2 sm:pr-4 text-white ring-1 ring-white/20 backdrop-blur-md sm:left-5 sm:top-5">
+            <span className="relative grid size-7 place-items-center rounded-full bg-sunbeam text-sumi sm:size-9">
               <motion.svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden animate={{ rotate: pct * 1.8 }}>
                 <circle cx="9" cy="9" r="3.4" fill="currentColor" />
                 {Array.from({ length: 8 }).map((_, i) => (
@@ -108,18 +108,18 @@ export default function LightStudio() {
             </span>
             <span className="leading-tight">
               <span className="hidden text-[11px] text-white/70 sm:block">Light in the room</span>
-              <span className="block text-lg font-semibold tabular-nums">{pct}%</span>
+              <span className="block text-[15px] font-semibold tabular-nums sm:text-lg">{pct}%</span>
             </span>
           </div>
 
-          <div className="absolute right-3 top-3.5 flex gap-0.5 rounded-full bg-black/35 p-1 sm:right-5 sm:top-5 sm:gap-1 ring-1 ring-white/20 backdrop-blur-md sm:right-5 sm:top-5">
+          <div className="absolute right-3 top-3 flex gap-0.5 rounded-full bg-black/35 p-1 sm:right-5 sm:top-5 sm:gap-1 ring-1 ring-white/20 backdrop-blur-md sm:right-5 sm:top-5">
             {times.map((t) => (
               <button
                 key={t.id}
                 type="button"
                 onClick={() => setTimeId(t.id)}
                 aria-pressed={t.id === timeId}
-                className={`relative rounded-full px-2.5 py-1.5 text-[11px] font-semibold transition-colors sm:px-3 sm:text-[12px] ${
+                className={`relative rounded-full px-2 py-1 text-[11px] font-semibold sm:py-1.5 sm:px-2.5 transition-colors sm:px-3 sm:text-[12px] ${
                   t.id === timeId ? "text-sumi" : "text-white/80 hover:text-white"
                 }`}
               >
@@ -132,9 +132,9 @@ export default function LightStudio() {
           </div>
 
           {/* Mobile dock: fabric + curtains live on the photo, so every change is visible */}
-          <div className="absolute inset-x-3 bottom-3 rounded-[22px] bg-black/40 p-3 text-white ring-1 ring-white/15 backdrop-blur-md md:hidden">
+          <div className="absolute inset-x-2.5 bottom-2.5 rounded-[18px] bg-black/40 px-2.5 py-2 text-white ring-1 ring-white/15 backdrop-blur-md md:hidden">
             <div className="flex items-center justify-between gap-3">
-              <div role="radiogroup" aria-label="Fabric" className="flex gap-1.5">
+              <div role="radiogroup" aria-label="Fabric" className="flex gap-2 p-0.5">
                 {fabrics.map((f) => {
                   const active = f.id === fabricId;
                   return (
@@ -145,8 +145,8 @@ export default function LightStudio() {
                       aria-checked={active}
                       aria-label={f.name}
                       onClick={() => setFabricId(f.id)}
-                      className={`pleats size-10 rounded-full transition-[box-shadow,transform] duration-300 ${
-                        active ? "scale-105 ring-2 ring-white ring-offset-2 ring-offset-black/40" : "ring-1 ring-white/25"
+                      className={`pleats size-7 rounded-full transition-[box-shadow,transform] duration-300 ${
+                        active ? "ring-2 ring-white ring-offset-2 ring-offset-black/40" : "ring-1 ring-white/25"
                       }`}
                       style={{ backgroundColor: f.tone }}
                     />
@@ -160,12 +160,12 @@ export default function LightStudio() {
                 transition={{ duration: 0.4, ease: settle }}
                 className="min-w-0 text-right leading-tight"
               >
-                <p className="truncate text-[13px] font-semibold">{fabric.name}</p>
-                <p className="text-[11px] text-white/65">{Math.round(fabric.pass * 100)}% light through</p>
+                <p className="truncate text-[12px] font-semibold">{fabric.name}</p>
+                <p className="text-[10px] text-white/65">{Math.round(fabric.pass * 100)}% light through</p>
               </motion.div>
             </div>
-            <div className="mt-2.5 flex items-center gap-3 border-t border-white/10 pt-2">
-              <span className="shrink-0 text-[11px] font-medium text-white/70">Curtains</span>
+            <div className="mt-1.5 flex items-center gap-2.5 border-t border-white/10 pt-0.5">
+              <span className="shrink-0 text-[10px] font-medium text-white/70">Curtains</span>
               <input
                 type="range"
                 min={0}
@@ -176,7 +176,7 @@ export default function LightStudio() {
                 className="studio-range studio-range--light"
                 style={{ "--fill": `${closed}%` } as React.CSSProperties}
               />
-              <span className="w-10 shrink-0 text-right text-[12px] font-semibold tabular-nums">{closed}%</span>
+              <span className="w-9 shrink-0 text-right text-[11px] font-semibold tabular-nums">{closed}%</span>
             </div>
           </div>
         </div>

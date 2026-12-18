@@ -24,7 +24,8 @@ export default function Reasons() {
         className="text-[clamp(1.6rem,2.8vw,2.4rem)] font-semibold uppercase leading-[1.1] tracking-[-0.02em]"
       />
 
-      <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:h-[620px] lg:grid-cols-4">
+      {/* Phones: a row you swipe sideways, so the page stays short */}
+      <ul className="no-scrollbar -mx-5 mt-8 flex snap-x snap-mandatory scroll-px-5 gap-3 overflow-x-auto px-5 sm:mx-0 sm:mt-10 sm:grid sm:snap-none sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:h-[620px] lg:grid-cols-4">
         {reasons.map((r, i) => {
           // After the reference: overlay / text below / overlay / text above
           const mode = (["overlay", "below", "overlay", "above"] as const)[i];
@@ -35,14 +36,14 @@ export default function Reasons() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-10% 0px" }}
               transition={{ duration: 1.1, ease: settle, delay: i * 0.1 }}
-              className="group flex flex-col gap-5"
+              className="group flex w-[82%] shrink-0 snap-start flex-col gap-5 sm:w-auto"
             >
               {mode === "above" && (
                 <div className="hidden px-1 lg:block">
                   <Copy n={i + 1} title={r.title} body={r.body} dark />
                 </div>
               )}
-              <div className="relative isolate min-h-[380px] flex-1 overflow-hidden rounded-[20px] bg-washi-deep">
+              <div className="relative isolate min-h-[420px] flex-1 sm:min-h-[380px] overflow-hidden rounded-[20px] bg-washi-deep">
                 <motion.div
                   className="absolute inset-0 -z-10"
                   initial={{ scale: 1.2 }}
