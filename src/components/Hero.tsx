@@ -38,8 +38,8 @@ export default function Hero() {
     <section id="top" ref={ref}>
       <motion.div
         onPointerMove={onMove}
-        initial={{ clipPath: "inset(6% 5% 6% 5% round 40px)" }}
-        animate={{ clipPath: "inset(0% 0% 0% 0% round 0px 0px 36px 36px)" }}
+        initial={{ clipPath: "inset(6% 5% 6% 5% round 40px 40px 40px 40px)" }}
+        animate={{ clipPath: "inset(0% 0% 0% 0% round 0px 0px 0px 0px)" }}
         transition={{ duration: 1.5, ease: [0.76, 0, 0.24, 1], delay: 0.1 }}
         className="relative isolate flex min-h-[680px] flex-col overflow-hidden bg-sumi text-white sm:h-[100svh] sm:max-h-[900px]"
       >
@@ -55,7 +55,7 @@ export default function Hero() {
               alt="Living room with zebra blinds and soft daylight"
               fill
               preload
-              quality={80}
+              quality={90}
               sizes="100vw"
               className="object-cover"
             />

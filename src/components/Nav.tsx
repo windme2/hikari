@@ -30,7 +30,10 @@ export default function Nav() {
     setSolid(y > 60);
     // Only react to a clear direction, so Lenis easing at the end of a scroll
     // (tiny deltas) doesn't flip the header back into view.
-    if (y < 120) setHidden(false);
+    // Stay in view until the catalog ("Modern solutions") reaches the header
+    const catalog = document.getElementById("catalog");
+    const hideFrom = catalog ? catalog.getBoundingClientRect().top + y - 100 : 120;
+    if (y < hideFrom) setHidden(false);
     else if (y > prev + 1) setHidden(true);
     else if (y < prev - 4) setHidden(false);
     if (openedAt.current !== null && Math.abs(y - openedAt.current) > 40) {

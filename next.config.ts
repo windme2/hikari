@@ -11,7 +11,8 @@ const nextConfig: NextConfig = {
         pathname: "/photo-**",
       },
     ],
-    qualities: [70, 80],
+    qualities: [70, 80, 90],
+    formats: ["image/avif", "image/webp"],
   },
   turbopack: {
     rules: {

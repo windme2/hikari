@@ -9,7 +9,7 @@ export const brand = {
 };
 
 export const photos = {
-  hero: img("1643949914872-317d6047f107", 2400),
+  hero: img("1643949914872-317d6047f107", 3840),
   studio: img("1758315417320-a8bbed64d29b", 2000),
   visit: img("1781888699751-15f2b304693c", 2000),
 };
